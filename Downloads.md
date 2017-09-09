@@ -2,4 +2,4 @@
 
 [Download XCast Client for windows](https://github.com/appstone-xcast/xcast-client): Use this tool to send a webpage to XCast
 
-[Download Google Chrome **Required**](https://www.google.com/chrome)
+[Download Google Chrome - **Required**](https://www.google.com/chrome)
