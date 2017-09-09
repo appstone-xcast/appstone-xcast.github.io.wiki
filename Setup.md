@@ -9,3 +9,6 @@ Move it to anywhere the XCast Device can access (Do not use network share eg. \\
 
 ![Setup1](http://xcast.appstone.net/wiki-img/setup4.PNG)
 Copy the path
+
+![Setup1](http://xcast.appstone.net/wiki-img/setup5.PNG)
+Download the client from the downloads page, and unzip it.
