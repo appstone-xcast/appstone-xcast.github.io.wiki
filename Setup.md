@@ -5,4 +5,7 @@ Go to the downloads page, and click download XCast Server for windows, then clon
 Extract it
 
 ![Setup1](http://xcast.appstone.net/wiki-img/setup3.PNG)
-Move it to anywhere on the XCast Device can access (Do not use network share eg. \\Server01\Data, instead, use a network drive like Z:
+Move it to anywhere the XCast Device can access (Do not use network share eg. \\Server01\Data, instead, use a network drive like Z:
+
+![Setup1](http://xcast.appstone.net/wiki-img/setup4.PNG)
+Copy the path
