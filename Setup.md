@@ -1,1 +1,1 @@
-Setup
+![Setup1](http://xcast.appstone.net/wiki-img/setup1.PNG)
